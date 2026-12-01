@@ -15,6 +15,14 @@
 - ✅ [2] [Digital Signal Processing Using MATLAB — ამოხსნები](https://drive.google.com/file/d/1nd2ObU4cImYh0R412KcQoaTxOTonJioe/view?usp=sharing)
 - ✅ [3] [Applied Digital Signal Processing — ამოხსნები](https://drive.google.com/file/d/1bpyNl1Ugp6BYxB6EaGVTJMIYeHz6Em-E/view?usp=sharing)
 
+---
+
+### ლექცია 24/25 — მულტიფაზური განლაგება (მრავალსიჩქარიანი სიგნალების დამუშავება)
+
+- 🖥️ [ლექციის სქრინი](https://drive.google.com/file/d/1Cum6cz1oOWUAQq377KwExZG0ha_Za-Yw/view?usp=drive_link)
+- 📝 დავალება:
+  - წიგნიდან [1] წაიკითხეთ თავი 4.7, გვერდები 197–201;
+  - ამოცანები წიგნიდან [1]: 4.36, 4.37, 4.38, 4.39, 4.41, 4.42, 4.46, 4.49.
 
 ### ლექცია 22/23 — დისკრეტული სიგნალების დისკრეტიზაცია: დაუნსემპლინგი და აფსემპლინგი (+ ინტერპოლაცია)
 
