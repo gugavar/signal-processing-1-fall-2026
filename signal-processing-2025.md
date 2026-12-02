@@ -42,7 +42,7 @@
 
 ### ლექცია 24/25 — მულტიფაზური განლაგება (მრავალსიჩქარიანი სიგნალების დამუშავება)
 
-- 🖥️ [ლექციის სქრინი](https://drive.google.com/file/d/1Cum6cz1oOWUAQq377KwExZG0ha_Za-Yw/view?usp=drive_link)
+- 🖥️ [ლექციის სქრინი](https://drive.google.com/file/d/122gAB3tgmTWsamJyeTqoDpeb95hpRINv/view?usp=drive_link)
 - 📝 დავალება:
   - წიგნიდან [1] წაიკითხეთ თავი 4.7, გვერდები 197–201;
   - ამოცანები წიგნიდან [1]: 4.36, 4.37, 4.38, 4.39, 4.41, 4.42, 4.46, 4.49.
